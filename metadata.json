@@ -1,0 +1,6 @@
+{
+  "name": "微信小程序模拟器与开发工具",
+  "description": "一个功能完备的微信小程序可视化模拟器、代码编辑器与 AI 辅助开发工具。支持实时 WXML/WXSS/JS 渲染、交互逻辑运行、控制台调试以及一键导出导入微信开发者工具的工程压缩包。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
